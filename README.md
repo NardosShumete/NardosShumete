@@ -16,11 +16,12 @@
 ---
 
 ### 🚀 About Me
-- 🔭 Currently working on improving my **Store Management** and **Inventory Systems**
+- 🔭 Currently working on improving my **Personal-Finance-Tracker
+Public** and **Inventory Systems**
 - 🌱 Learning **Android development with Jetpack Compose** and **Backend technologies**
 - 💡 Interested in **software engineering**, **problem-solving**, and **building real-world projects**
 - 🎓 Student / Aspiring Developer from Ethiopia
-- 📫 Reach me at: **your.email@example.com** (replace with your actual email)
+- 📫 Reach me at: **Shumetnardos40@gmail.com** (replace with your actual email)
 
 ---
 
@@ -58,9 +59,9 @@
 
 Here are some of my best works:
 
-- **[StoreManagementSystems](https://github.com/NardosShumete/StoreManagementSystems)** — Group project for managing store operations (Java)
-- **[InventorySalesSystem](https://github.com/NardosShumete/InventorySalesSystem)** — Complete inventory and sales management (C#)
-- **[Personal-Finance-Tracker](https://github.com/NardosShumete/Personal-Finance-Tracker)** — Personal finance tracking app (Kotlin)
+- **[StoreManagementSystems](https://github.com/NardosShumete/StoreMangementSystems.git)** — Group project for managing store operations (Java)
+- **[InventorySalesSystem](https://github.com/NardosShumete/InventoryMangementsys.git)** — Complete inventory and sales management (C#)
+- **[Personal-Finance-Tracker](https://github.com/NardosShumete/Personal-Finance-Tracker.git)** — Personal finance tracking app (Kotlin)
 - **[jet pack-compose-assignment](https://github.com/NardosShumete/jetpack-compose-assignment)** — Android UI with Jetpack Compose (Kotlin)
 - **[SnakeGamewithPython](https://github.com/NardosShumete/SnakeGamewithPython)** — Classic Snake game built with Python
 - **[Book-Tracker](https://github.com/NardosShumete/Book-Tracker)** — Book tracking application (C++)
@@ -73,10 +74,10 @@ Here are some of my best works:
 
 <p align="center">
   <!-- Add your actual links here -->
-  <a href="https://linkedin.com/in/yourprofile" target="_blank">
+  <a href="[https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/nardos-shumete-265729358?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.email@example.com">
+  <a href="mailto:your.shumetnardos40@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
