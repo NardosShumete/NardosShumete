@@ -1,93 +1,88 @@
-<!-- Header Banner -->
 <p align="center">
-  <img src="https://github.com/NardosShumete/NardosShumete/blob/main/banner.png" alt="Nardos Shumete Banner" width="100%" />
-</p>
-
-<h1 align="center">Hi there, I'm Nardos Shumete 👋</h1>
-
-<p align="center">
-  <strong>Aspiring Software Developer</strong> passionate about building practical applications with <strong>Java, Kotlin, C#, Python</strong> and more.
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D98E2B,100:1F7A6C&height=200&section=header&text=Hi there, I'm Nardos Shumete 👋&fontSize=34&fontColor=F4EFE6&fontAlignY=36&desc=Aspiring Software Developer&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Hi there, I'm Nardos Shumete — Aspiring Software Developer" />
 </p>
 
 <p align="center">
-  I love creating inventory systems, mobile apps, finance trackers, games, and full-stack solutions.
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=20&pause=1000&color=D98E2B&center=true&vCenter=true&width=560&lines=Building+with+Java%2C+Kotlin+%26+C%23;Exploring+Android+with+Jetpack+Compose;Turning+everyday+problems+into+small+apps" alt="Typing SVG" />
+</p>
+
+<p align="center">
+  I build practical, everyday software — inventory systems, finance trackers, and small games — mostly in <strong>Java, Kotlin, C#, and Python</strong>.
+</p>
+
+<br/>
+
+## 🧑‍💻 About Me
+
+- 🔭 Currently improving my **Personal Finance Tracker** and a couple of inventory management projects
+- 🌱 Learning **Android development with Jetpack Compose**, and building up my backend fundamentals
+- 💡 Driven by problem-solving and building tools people can actually use day to day
+- 🎓 Student and aspiring software developer, based in Ethiopia
+- 📫 Reach me at **shumetnardos40@gmail.com**
+
+---
+
+## 🛠️ Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,cs,kotlin,py,js,php,cpp&theme=dark" alt="Java, C#, Kotlin, Python, JavaScript, PHP, C++" />
 </p>
 
 ---
 
-### 🚀 About Me
-- 🔭 Currently working on improving my **Personal-Finance-Tracker
-Public** and **Inventory Systems**
-- 🌱 Learning **Android development with Jetpack Compose** and **Backend technologies**
-- 💡 Interested in **software engineering**, **problem-solving**, and **building real-world projects**
-- 🎓 Student / Aspiring Developer from Ethiopia
-- 📫 Reach me at: **Shumetnardos40@gmail.com** (replace with your actual email)
-
----
-
-### 🛠️ Tech Stack
+## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=NardosShumete&show_icons=true&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&icon_color=1F7A6C" alt="Nardos's GitHub Stats" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NardosShumete&layout=compact&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&langs_count=8" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=NardosShumete&hide_border=true&background=14151A&ring=D98E2B&fire=D98E2B&currStreakLabel=D98E2B&sideLabels=F4EFE6&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=9C9483" alt="GitHub Streak Stats" />
 </p>
 
 ---
 
-### 📊 GitHub Stats
+## 🧰 Things I've Built
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=NardosShumete&show_icons=true&theme=radical&hide_border=true" alt="Nardos's GitHub Stats" />
+  <a href="https://github.com/NardosShumete/StoreMangementSystems"><img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=StoreMangementSystems&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&icon_color=1F7A6C" alt="Store Management Systems" /></a>
+  <a href="https://github.com/NardosShumete/InventoryMangementsys"><img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=InventoryMangementsys&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&icon_color=1F7A6C" alt="Inventory Sales System" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=NardosShumete&theme=radical&hide_border=true" alt="GitHub Streak" />
+  <a href="https://github.com/NardosShumete/Personal-Finance-Tracker"><img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=Personal-Finance-Tracker&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&icon_color=1F7A6C" alt="Personal Finance Tracker" /></a>
+  <a href="https://github.com/NardosShumete/jetpack-compose-assignment"><img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=jetpack-compose-assignment&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&icon_color=1F7A6C" alt="Jetpack Compose Assignment" /></a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NardosShumete&layout=compact&theme=radical&hide_border=true" alt="Top Languages" />
+  <a href="https://github.com/NardosShumete/SnakeGamewithPython"><img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=SnakeGamewithPython&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&icon_color=1F7A6C" alt="Snake Game with Python" /></a>
+  <a href="https://github.com/NardosShumete/Book-Tracker"><img width="47%" src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=Book-Tracker&hide_border=true&bg_color=14151A&title_color=D98E2B&text_color=F4EFE6&icon_color=1F7A6C" alt="Book Tracker" /></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/NardosShumete?tab=repositories">
+    <img src="https://img.shields.io/badge/See_all_repositories-D98E2B?style=for-the-badge&logo=github&logoColor=14151A" alt="All repositories" />
+  </a>
 </p>
 
 ---
 
-### 🔥 Featured Projects
-
-Here are some of my best works:
-
-- **[StoreManagementSystems](https://github.com/NardosShumete/StoreMangementSystems.git)** — Group project for managing store operations (Java)
-- **[InventorySalesSystem](https://github.com/NardosShumete/InventoryMangementsys.git)** — Complete inventory and sales management (C#)
-- **[Personal-Finance-Tracker](https://github.com/NardosShumete/Personal-Finance-Tracker.git)** — Personal finance tracking app (Kotlin)
-- **[jet pack-compose-assignment](https://github.com/NardosShumete/jetpack-compose-assignment)** — Android UI with Jetpack Compose (Kotlin)
-- **[SnakeGamewithPython](https://github.com/NardosShumete/SnakeGamewithPython)** — Classic Snake game built with Python
-- **[Book-Tracker](https://github.com/NardosShumete/Book-Tracker)** — Book tracking application (C++)
-
-→ Check all my [repositories here](https://github.com/NardosShumete?tab=repositories)
-
----
-
-### 📫 Connect With Me
+## 📫 Let's Connect
 
 <p align="center">
-  <!-- Add your actual links here -->
-  <a href="[https://linkedin.com/in/yourprofile](https://www.linkedin.com/in/nardos-shumete-265729358?utm_source=share_via&utm_content=profile&utm_medium=member_android)" target="_blank">
+  <a href="https://www.linkedin.com/in/nardos-shumete-265729358/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="mailto:your.shumetnardos40@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:Shumetnardos40@gmail.com">
+    <img src="https://img.shields.io/badge/Email-1F7A6C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
 </p>
 
----
+<p align="center"><i>Thanks for stopping by — feel free to explore my repositories or reach out if you'd like to collaborate ⭐</i></p>
 
 <p align="center">
-  <i>Thanks for visiting my profile! ⭐ Feel free to explore my projects and reach out if you'd like to collaborate.</i>
+  <img src="https://komarev.com/ghpvc/?username=NardosShumete&label=Profile%20Views&color=D98E2B&style=flat-square" alt="Profile Views" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=NardosShumete&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:D98E2B,100:1F7A6C&height=120&section=footer" width="100%" alt="" />
