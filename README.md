@@ -3,19 +3,22 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/NardosShumete">
-    <img src="https://img.shields.io/badge/GitHub-NardosShumete-14151A?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/nardos-shumete-265729358/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="mailto:Shumetnardos40@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-1F7A6C?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1200&color=D98E2B&center=true&vCenter=true&width=700&lines=Building+practical+software+solutions;Developing+Android+apps+with+Kotlin;Building+backend+systems+and+APIs;Exploring+AWS+and+cloud+engineering;Turning+real-world+problems+into+software" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1200&color=D98E2B&center=true&vCenter=true&width=700&lines=Building+practical+software+solutions;Developing+Android+apps+with+Kotlin;Building+backend+systems+and+APIs;Exploring+AWS+and+cloud+engineering;Turning+real-world+problems+into+software" />
+  <a href="https://nardos-shumete-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/🌐%20Personal%20Portfolio-D98E2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal Portfolio" />
+  </a>
+  <a href="https://github.com/NardosShumete">
+    <img src="https://img.shields.io/badge/GitHub-NardosShumete-14151A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://www.linkedin.com/in/nardos-shumete-265729358/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:Shumetnardos40@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-1F7A6C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
 </p>
 
 ---
