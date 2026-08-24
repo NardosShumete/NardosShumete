@@ -23,6 +23,15 @@
 
 ---
 
+<h2 align="center">🔥 GitHub Contribution Streak</h2>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com/?user=NardosShumete&hide_border=true&background=14151A&ring=D98E2B&fire=D98E2B&currStreakLabel=D98E2B&sideLabels=F4EFE6&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=9C9483"
+    alt="Nardos Shumete GitHub Streak"
+  />
+</p>
+
 ## 👨‍💻 About Me
 
 I'm a **student and aspiring software developer from Ethiopia** who enjoys turning real-world problems into practical software solutions.
@@ -162,6 +171,8 @@ Application Development • Data Management
 </p>
 
 ---
+
+
 
 ## 🎯 Current Focus
 
