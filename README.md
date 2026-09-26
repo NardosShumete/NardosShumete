@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <a href="https://nardos-shumete-portfolio.vercel.app/">
+  <a href="https://nardos-portfolio-seven.vercel.app//">
     <img src="https://img.shields.io/badge/🌐%20Personal%20Portfolio-D98E2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal Portfolio" />
   </a>
   <a href="https://github.com/NardosShumete">
