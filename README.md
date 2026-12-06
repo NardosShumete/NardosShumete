@@ -1,184 +1,272 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:D98E2B,100:1F7A6C&height=200&section=header&text=Nardos%20Shumete%20👋&fontSize=40&fontColor=F4EFE6&fontAlignY=38&desc=Software%20Developer%20%7C%20Android%20%7C%20Backend%20%7C%20Cloud&descAlignY=62&descSize=17&animation=fadeIn" width="100%" />
-</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&size=19&pause=1200&color=D98E2B&center=true&vCenter=true&width=700&lines=Building+practical+software+solutions;Developing+Android+apps+with+Kotlin;Building+backend+systems+and+APIs;Exploring+AWS+and+cloud+engineering;Turning+real-world+problems+into+software" />
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://nardos-portfolio-seven.vercel.app//">
-    <img src="https://img.shields.io/badge/🌐%20Personal%20Portfolio-D98E2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Personal Portfolio" />
-  </a>
-  <a href="https://github.com/NardosShumete">
-    <img src="https://img.shields.io/badge/GitHub-NardosShumete-14151A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="https://www.linkedin.com/in/nardos-shumete-265729358/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:Shumetnardos40@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-1F7A6C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F7A6C,50:17695E,100:D98E2B&height=230&section=header&text=Nardos%20Shumete&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Software%20Developer%20%7C%20Android%20%7C%20Backend%20%7C%20Cloud&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Profile Header"/>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1100&color=D98E2B&center=true&vCenter=true&width=750&lines=Hi+there!+I'm+Nardos+Shumete+%F0%9F%91%8B;Android+%26+Backend+Developer;Exploring+Cloud+Engineering+%E2%98%81%EF%B8%8F;Building+Solutions+for+Real-World+Problems;Always+Learning+%7C+Always+Building" alt="Typing Introduction"/>
+
+<br/>
+
+<a href="https://nardos-portfolio-seven.vercel.app/">
+<img src="https://img.shields.io/badge/Portfolio-D98E2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+<a href="https://github.com/NardosShumete">
+<img src="https://img.shields.io/badge/GitHub-14151A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
+<a href="https://www.linkedin.com/in/nardos-shumete-265729358/">
+<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+<a href="mailto:Shumetnardos40@gmail.com">
+<img src="https://img.shields.io/badge/Email-1F7A6C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=NardosShumete&style=for-the-badge&color=1F7A6C&label=PROFILE+VIEWS" alt="Profile Views"/>
+
+</div>
 
 ---
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com/?user=NardosShumete&hide_border=true&background=14151A&ring=D98E2B&fire=D98E2B&currStreakLabel=D98E2B&sideLabels=F4EFE6&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=9C9483"
-    alt="Nardos Shumete GitHub Streak"
-  />
-</p>
 
 ## 👨‍💻 About Me
 
-I'm a **student and aspiring software developer from Ethiopia** who enjoys turning real-world problems into practical software solutions.
+```yaml
+name: Nardos Shumete
+location: Ethiopia 🇪🇹
+role: IT Student & Aspiring Software Developer
 
-My current focus is on building stronger skills across **Android development, backend development, cloud engineering, and IT systems**.
+interests:
+  - Android Development
+  - Backend Engineering
+  - Cloud Computing
+  - IT Systems & Automation
+  - Problem Solving
 
-- 🔭 Currently building **Personal Finance Tracker** and **Inventory Management** projects
-- 🌱 Learning **Android development with Kotlin & Jetpack Compose**
-- ☁️ Exploring **AWS, serverless architecture, and cloud engineering**
-- ⚙️ Developing backend skills with **C#, .NET, PHP, Laravel, and APIs**
-- 🗄️ Working with **MySQL, SQL Server, and SQLite**
-- 💡 Interested in problem-solving and building useful applications
-- 🎓 IT student based in Ethiopia
+currently_learning:
+  - Kotlin & Jetpack Compose
+  - AWS & Serverless Architecture
+  - Backend APIs & System Design
+
+currently_building:
+  - Personal Finance Tracker
+  - Inventory Management System
+
+goal: "Build practical software that solves real problems."
+```
+
+I'm a passionate **IT student and aspiring software developer from Ethiopia**, focused on creating practical applications and improving my engineering skills.
+
+I enjoy working across mobile applications, backend systems, databases, and cloud technologies.
+
+My approach is simple:
+
+**Learn → Build → Improve → Repeat 🚀**
 
 ---
 
-## 🧰 Tech Stack
+## 🛠️ Technologies & Tools
+
+<div align="center">
 
 ### 💻 Programming Languages
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=kotlin,java,cs,python,php,js,cpp" />
-</p>
+<img src="https://skillicons.dev/icons?i=kotlin,java,cs,python,php,js,cpp&theme=dark" alt="Programming Languages"/>
 
-### 📱 Application Development
+### 📱 Mobile & Frontend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=androidstudio,androidstudio,react" />
-</p>
+<img src="https://skillicons.dev/icons?i=androidstudio,react,html,css&theme=dark" alt="Application Development"/>
 
-### ⚙️ Backend & Frameworks
+<br/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=dotnet,laravel,nodejs,flask" />
-</p>
+<img src="https://img.shields.io/badge/Jetpack_Compose-4285F4?style=flat-square&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose"/>
+<img src="https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white" alt="Android"/>
 
-### ☁️ Cloud & Infrastructure
+### ⚙️ Backend Development
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github" />
-</p>
+<img src="https://skillicons.dev/icons?i=dotnet,laravel,nodejs,flask&theme=dark" alt="Backend Technologies"/>
 
-### 🗄️ Databases
+<br/>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb" />
-</p>
+<img src="https://img.shields.io/badge/REST_APIs-1F7A6C?style=flat-square&logo=postman&logoColor=white" alt="REST APIs"/>
+<img src="https://img.shields.io/badge/ASP.NET_Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core"/>
+
+### ☁️ Cloud, DevOps & Tools
+
+<img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,postman,vscode&theme=dark" alt="Cloud and Developer Tools"/>
+
+### 🗄️ Database Technologies
+
+<img src="https://skillicons.dev/icons?i=mysql,sqlite,mongodb&theme=dark" alt="Databases"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
+
+</div>
 
 ---
 
 ## 🚀 Featured Projects
 
-<table>
-<tr>
-<td width="50%">
+<div align="center">
+
+<a href="https://github.com/NardosShumete/Personal-Finance-Tracker">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=Personal-Finance-Tracker&theme=github_dark&hide_border=true&title_color=D98E2B&icon_color=1F7A6C&text_color=F4EFE6&bg_color=14151A" alt="Personal Finance Tracker"/>
+</a>
+
+<a href="https://github.com/NardosShumete/InventoryMangementsys">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=InventoryMangementsys&theme=github_dark&hide_border=true&title_color=D98E2B&icon_color=1F7A6C&text_color=F4EFE6&bg_color=14151A" alt="Inventory Management System"/>
+</a>
+
+<a href="https://github.com/NardosShumete/StoreMangementSystems">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=StoreMangementSystems&theme=github_dark&hide_border=true&title_color=D98E2B&icon_color=1F7A6C&text_color=F4EFE6&bg_color=14151A" alt="Store Management System"/>
+</a>
+
+<a href="https://github.com/NardosShumete/Book-Tracker">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=NardosShumete&repo=Book-Tracker&theme=github_dark&hide_border=true&title_color=D98E2B&icon_color=1F7A6C&text_color=F4EFE6&bg_color=14151A" alt="Book Tracker"/>
+</a>
+
+</div>
 
 ### 💰 Personal Finance Tracker
 
-A practical application for managing personal income, expenses, and financial records.
+An Android application designed to simplify personal financial management.
 
-**Focus:**  
-Kotlin • Android • Jetpack Compose • SQLite
+**Key Areas:**
+- Income and expense tracking
+- Personal financial records
+- Mobile UI development
+- Local database integration
 
-<a href="https://github.com/NardosShumete/Personal-Finance-Tracker">
-<img src="https://img.shields.io/badge/View%20Project-D98E2B?style=for-the-badge&logo=github&logoColor=14151A" />
-</a>
+**Tech:** `Kotlin` `Android` `Jetpack Compose` `SQLite`
 
-</td>
+[🔗 View Repository](https://github.com/NardosShumete/Personal-Finance-Tracker)
 
-<td width="50%">
+### 📦 Inventory Management System
 
-### 📦 Inventory Management
+A system designed to manage inventory and business operations.
 
-A management system designed to handle products, stock, sales, and inventory operations.
+**Key Areas:**
+- Product and stock management
+- Inventory records
+- Sales operations
+- Database-driven business logic
 
-**Focus:**  
-C# • .NET • Database • Business Logic
+**Tech:** `C#` `.NET` `Database Systems`
 
-<a href="https://github.com/NardosShumete/InventoryMangementsys">
-<img src="https://img.shields.io/badge/View%20Project-D98E2B?style=for-the-badge&logo=github&logoColor=14151A" />
-</a>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%">
+[🔗 View Repository](https://github.com/NardosShumete/InventoryMangementsys)
 
 ### 🏪 Store Management System
 
-A software project focused on managing store operations and business data.
+An application focused on organizing store operations and managing business data.
 
-**Focus:**  
-Application Development • Database • Management Systems
+**Tech:** `Application Development` `Database` `Management Systems`
 
-<a href="https://github.com/NardosShumete/StoreMangementSystems">
-<img src="https://img.shields.io/badge/View%20Project-D98E2B?style=for-the-badge&logo=github&logoColor=14151A" />
-</a>
-
-</td>
-
-<td width="50%">
+[🔗 View Repository](https://github.com/NardosShumete/StoreMangementSystems)
 
 ### 📚 Book Tracker
 
-A simple application for tracking books and reading-related information.
+A simple application for managing books and tracking reading-related information.
 
-**Focus:**  
-Application Development • Data Management
+**Tech:** `Application Development` `Data Management`
 
-<a href="https://github.com/NardosShumete/Book-Tracker">
-<img src="https://img.shields.io/badge/View%20Project-D98E2B?style=for-the-badge&logo=github&logoColor=14151A" />
-</a>
-
-</td>
-</tr>
-</table>
+[🔗 View Repository](https://github.com/NardosShumete/Book-Tracker)
 
 ---
 
-## 📊 GitHub
+## 📊 GitHub Analytics
 
-<p align="center">
+<div align="center">
 
-<img src="https://img.shields.io/github/followers/NardosShumete?style=for-the-badge&logo=github&label=Followers&color=1F7A6C" />
+<img src="https://github-readme-stats.vercel.app/api?username=NardosShumete&show_icons=true&theme=github_dark&hide_border=true&title_color=D98E2B&icon_color=1F7A6C&text_color=F4EFE6&bg_color=14151A&rank_icon=github" alt="GitHub Statistics"/>
 
-<img src="https://img.shields.io/github/stars/NardosShumete?style=for-the-badge&logo=github&label=Total%20Stars&color=D98E2B" />
+<br/>
 
-<img src="https://img.shields.io/github/last-commit/NardosShumete/Personal-Finance-Tracker?style=for-the-badge&logo=github&label=Recent%20Project%20Commit&color=1F7A6C" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=NardosShumete&layout=compact&theme=github_dark&hide_border=true&title_color=D98E2B&text_color=F4EFE6&bg_color=14151A&langs_count=8" alt="Most Used Languages"/>
 
-</p>
+<br/>
 
-<p align="center">
-  <a href="https://github.com/NardosShumete?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-D98E2B?style=for-the-badge&logo=github&logoColor=14151A" />
-  </a>
-</p>
+<img src="https://streak-stats.demolab.com/?user=NardosShumete&theme=dark&hide_border=true&background=14151A&ring=D98E2B&fire=D98E2B&currStreakLabel=D98E2B&sideLabels=F4EFE6&currStreakNum=F4EFE6&sideNums=F4EFE6&dates=9C9483" alt="GitHub Streak"/>
+
+</div>
 
 ---
 
+## 📈 Contribution Activity
 
+<div align="center">
 
-## 🎯 Current Focus
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=NardosShumete&bg_color=14151A&color=D98E2B&line=1F7A6C&point=F4EFE6&area=true&hide_border=true" width="100%" alt="GitHub Contribution Graph"/>
+
+</div>
+
+---
+
+## 🎯 Current Learning Roadmap
+
+| Area | Current Focus |
+| :--- | :--- |
+| 📱 Android | Kotlin, Jetpack Compose, App Architecture |
+| ⚙️ Backend | REST APIs, .NET, Laravel |
+| ☁️ Cloud | AWS, Serverless Architecture |
+| 🗄️ Database | MySQL, SQL Server, SQLite |
+| 🛠️ IT Systems | Automation, Troubleshooting, Infrastructure |
+| 🧠 Problem Solving | Practical Projects, Clean Code |
+
+---
+
+## 🌱 Development Philosophy
+
+> "Great software starts with understanding a real problem and building a practical solution."
+
+I believe in continuous learning, experimenting with technologies, and turning knowledge into working applications.
 
 ```text
-Android Development    ███████████████░░░░░   Kotlin + Jetpack Compose
-Backend Development    █████████████░░░░░░░   APIs + .NET + Laravel
-Cloud Engineering      ███████████░░░░░░░░░   AWS + Serverless
-Database Systems       ██████████████░░░░░░   MySQL + SQL Server
-Problem Solving        █████████████████░░░   Practical Projects
+      IDEAS
+        |
+        v
+    RESEARCH
+        |
+        v
+      DESIGN
+        |
+        v
+      BUILD
+        |
+        v
+      TEST
+        |
+        v
+      IMPROVE
+        |
+        v
+   REAL SOLUTIONS 🚀
+```
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+I'm interested in learning, collaborating, and building useful software.
+
+<a href="https://nardos-portfolio-seven.vercel.app/">
+<img src="https://img.shields.io/badge/Visit_Portfolio-D98E2B?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+</a>
+
+<a href="https://www.linkedin.com/in/nardos-shumete-265729358/">
+<img src="https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+
+<a href="mailto:Shumetnardos40@gmail.com">
+<img src="https://img.shields.io/badge/Send_an_Email-1F7A6C?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+</a>
+
+<br/><br/>
+
+**⭐ Explore my repositories and follow my development journey!**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1F7A6C,100:D98E2B&height=110&section=footer" width="100%" alt="Footer"/>
+
+</div>
